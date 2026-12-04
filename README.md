@@ -1,10 +1,10 @@
 # Open B2B Datasets Directory: every SpecStream data family, with live row counts, columns and direct links
 
-SpecStream is the live web data engine. This repository is the map of its public dataset catalog at [specstream.ai/data](https://specstream.ai/data): 81 dataset families, 680,403 ready lists, each read from an official register, a procurement portal, a company's own site or an open map, with the source URL on every row.
+SpecStream is the live web data engine. This repository is the map of its public dataset catalog at [specstream.ai/data](https://specstream.ai/data): 81 dataset families and over 680,000 ready lists, each read from an official register, a procurement portal, a company's own site or an open map, with the source URL on every row.
 
 Use it three ways: browse the tables below, load [`catalog.csv`](catalog.csv) or [`catalog.json`](catalog.json) into your own tools, or search every ready list in plain words with the small CLI in this repository.
 
-![Families](https://img.shields.io/badge/families-81-blue) ![Ready lists](https://img.shields.io/badge/ready%20lists-680%2C403-green) ![Read](https://img.shields.io/badge/read-December%204%2C%202026-lightgrey)
+![Families](https://img.shields.io/badge/families-81-blue) ![Ready lists](https://img.shields.io/badge/ready%20lists-680K%2B-green) ![Read](https://img.shields.io/badge/read-December%204%2C%202026-lightgrey)
 
 ## Contents
 
