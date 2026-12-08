@@ -1,10 +1,23 @@
 # Open B2B Datasets Directory: every SpecStream data family, with live row counts, columns and direct links
 
-SpecStream is the live web data engine. This repository is the map of its public dataset catalog at [specstream.ai/data](https://specstream.ai/data): 81 dataset families and over 680,000 ready lists, each read from an official register, a procurement portal, a company's own site or an open map, with the source URL on every row.
+SpecStream is the live web data engine. This repository is the map of its public Instant Data Store at [specstream.ai/data](https://specstream.ai/data): **1,364 dataset hubs** and **2.18B+ ready CSV and Excel datasets** across 66 languages and 213 countries, each verified from official public registers, procurement portals, DNS and trust centers, SEC EDGAR, clinical trial registries, and company websites with a direct source URL on every row.
 
-Use it three ways: browse the tables below, load [`catalog.csv`](catalog.csv) or [`catalog.json`](catalog.json) into your own tools, or search every ready list in plain words with the small CLI in this repository.
+Every dataset downloads instantly by card, PayPal, Apple Pay, Google Pay, or 27 global payment methods ($15 to $99 one time, no account required), or is queried directly over MCP (`https://api.specstream.ai/mcp`), NLWeb (`https://specstream.ai/ask`), and our keyless Pure Deep Gold lookup API (`https://specstream.ai/v1/tools/pure-gold`).
 
-![Families](https://img.shields.io/badge/families-81-blue) ![Ready lists](https://img.shields.io/badge/ready%20lists-680K%2B-green) ![Read](https://img.shields.io/badge/read-December%204%2C%202026-lightgrey)
+![Hubs](https://img.shields.io/badge/dataset%20hubs-1%2C364-blue) ![Ready lists](https://img.shields.io/badge/ready%20lists-2.18B%2B-green) ![Pricing](https://img.shields.io/badge/one%20time-$15%20to%20$99-orange) ![Updated](https://img.shields.io/badge/updated-December%208%2C%202026-lightgrey)
+
+## Pure Deep Gold v3 Flagship Verticals (Live Instant Download)
+
+| Vertical | Hub URL | Sample API (No Key, 5 Live Rows) | Price |
+| --- | --- | --- | --- |
+| Ecommerce and Retail Stores (Shopify, WooCommerce, Brands) | [specstream.ai/data/ecom-retail-v3-lists](https://specstream.ai/data/ecom-retail-v3-lists) | [`/v1/tools/pure-gold/shopify?q=klaviyo`](https://specstream.ai/v1/tools/pure-gold/shopify?q=klaviyo) | $15 to $99 |
+| Enterprise DNS AI and SaaS Tech Stack | [specstream.ai/data/dns-stack-v3-lists](https://specstream.ai/data/dns-stack-v3-lists) | [`/v1/tools/pure-gold/dns-stack?q=anthropic`](https://specstream.ai/v1/tools/pure-gold/dns-stack?q=anthropic) | $15 to $99 |
+| Live ATS Hiring and Engineering Tech Stack | [specstream.ai/data/ats-hiring-v3-lists](https://specstream.ai/data/ats-hiring-v3-lists) | [`/v1/tools/pure-gold/ats-hiring?q=pytorch`](https://specstream.ai/v1/tools/pure-gold/ats-hiring?q=pytorch) | $15 to $99 |
+| SaaS Trust Centers and Subprocessor Compliance (SOC 2, ISO 27001, DORA) | [specstream.ai/data/trust-comp-v3-lists](https://specstream.ai/data/trust-comp-v3-lists) | [`/v1/tools/pure-gold/trust-centers?q=soc2`](https://specstream.ai/v1/tools/pure-gold/trust-centers?q=soc2) | $15 to $99 |
+| SEC Form D Funded Startups | [specstream.ai/data/sec-formd-v3-lists](https://specstream.ai/data/sec-formd-v3-lists) | [`/v1/tools/pure-gold/sec-formd?q=california`](https://specstream.ai/v1/tools/pure-gold/sec-formd?q=california) | $15 to $99 |
+| Private Equity Aging Owner Rollup SMBs | [specstream.ai/data/pe-smb-v3-lists](https://specstream.ai/data/pe-smb-v3-lists) | [`/v1/tools/pure-gold/pe-smb?q=hvac`](https://specstream.ai/v1/tools/pure-gold/pe-smb?q=hvac) | $15 to $99 |
+| App Marketplace Publishers and Micro PE Plugins | [specstream.ai/data/app-pub-v3-lists](https://specstream.ai/data/app-pub-v3-lists) | [`/v1/tools/pure-gold/app-publishers?q=shopify`](https://specstream.ai/v1/tools/pure-gold/app-publishers?q=shopify) | $15 to $99 |
+| High Authority Web Domains and Public Tech Stack | [specstream.ai/data/dns-pub-v3-lists](https://specstream.ai/data/dns-pub-v3-lists) | [`/v1/tools/pure-gold/dns-stack?q=cloudflare`](https://specstream.ai/v1/tools/pure-gold/dns-stack?q=cloudflare) | $15 to $99 |
 
 ## Contents
 
@@ -23,7 +36,7 @@ curl "https://api.specstream.ai/v1/data/lists/search?q=starbucks&limit=5"
 ```
 
 ```json
-{"lists": [{"family": "store-locations", "title": "Starbucks locations in the United States", "page": "/data/store-locations/brand/starbucks", "rows": 16571, "price_usd": 245.71}]}
+{"lists": [{"family": "store-locations", "title": "Starbucks locations in the United States", "page": "/data/store-locations/brand/starbucks", "rows": 16571, "price_usd": 49}]}
 ```
 
 The same search from the command line, standard library only (Python 3.9 or newer):
@@ -39,7 +52,7 @@ Every page also has a Markdown twin for agents and scripts: add `.md` to any `sp
 
 ## The catalog
 
-Counts were read from the live catalog on December 4, 2026. **Lists** is the number of ready lists in the family, **Rows** the size of its largest list. Each family name links to its page on specstream.ai.
+Counts were read from the live catalog on December 8, 2026. **Lists** is the number of ready lists in the family, **Rows** the size of its largest list. Each family name links to its page on specstream.ai.
 
 ### Companies and funding
 
