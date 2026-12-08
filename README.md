@@ -224,3 +224,10 @@ The code and this catalog are MIT. Each dataset family states its source and its
 * Ready datasets searched in plain words: [dataset finder](https://specstream.ai/tools/dataset-finder)
 * Current offers: [specstream.ai/deals](https://specstream.ai/deals)
 * Monthly plans: Starter $49, Growth $199 and Scale $499, each fee paid back as API credit; Enterprise from $2,500 a month. Every new account starts with $2 of credit, no card: [specstream.ai/pricing](https://specstream.ai/pricing)
+## Live Company Intelligence Dossiers & Custom Web Dataset Builder (Zero Signup)
+
+In addition to 2.18B+ ready structured CSV and Excel datasets across 1,364 families, SpecStream ships two instant zero-account intelligence engines built directly on our 12 corporate SQLite lakes and 6.77B page live web index:
+
+- **Live Company Intelligence Dossiers (`/dossier`, $19 one time, no account):** Cross references any company name or corporate domain (518,868+ indexed corporate domains at `https://specstream.ai/dossier/<domain>`, plus Markdown twins at `/dossier/<domain>.md`) across DNS tech stacks, SaaS trust centers, live ATS hiring, SEC Form D filings, Shopify stores, YC startups, H1B visa employers, CVEs, federal contracts, FDA clearances, clinical trials, and 25+ cited live web sources. Instant printable HTML/PDF, JSON, and CSV pack.
+- **Zero-Signup Custom Live Web Dataset Builder (`/build`, $29 for 100 rows / $79 for 500 rows):** Describe any custom dataset in plain English at `https://specstream.ai/build` to preview 5 live verified rows with source URLs and download 100 or 500 verified rows as CSV and JSON with no account or subscription.
+- **Keyless MCP Tools (`https://api.specstream.ai/mcp`):** AI assistants (ChatGPT, Claude, Cursor, Windsurf, Codex) can invoke `find_ready_list`, `lookup_pure_gold_sample`, `preview_company_dossier`, and `preview_custom_dataset` directly with zero API key required.
