@@ -1,3 +1,8 @@
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Specstreamai/open-b2b-datasets-directory/blob/main/SpecStream_2026_Live_Web_Data_Catalog.ipynb)
+[![SpecStream Live Data Store](https://api.specstream.ai/v1/badge/dataset?family=subprocessors)](https://specstream.ai/data)
+
+> **December 2026 Update:** SpecStream now indexes **2,180,930,388+ verified buyable lists across 1,364 live data families** at [specstream.ai/data](https://specstream.ai/data). Launch the interactive [Google Colab Explorer](https://colab.research.google.com/github/Specstreamai/open-b2b-datasets-directory/blob/main/SpecStream_2026_Live_Web_Data_Catalog.ipynb) or read the [December 2026 Global Web Data Benchmark Report (PDF)](./specstream-2026-global-web-data-benchmark.pdf).
+
 # Open B2B Datasets Directory: every SpecStream data family, with live row counts, columns and direct links
 
 SpecStream is the live web data engine. This repository is the map of its public Instant Data Store at [specstream.ai/data](https://specstream.ai/data): **1,364 dataset hubs** and **2.18B+ ready CSV and Excel datasets** across 66 languages and 213 countries, each verified from official public registers, procurement portals, DNS and trust centers, SEC EDGAR, clinical trial registries, and company websites with a direct source URL on every row.
