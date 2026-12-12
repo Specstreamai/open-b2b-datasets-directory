@@ -1,28 +1,44 @@
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Specstreamai/open-b2b-datasets-directory/blob/main/SpecStream_2026_Live_Web_Data_Catalog.ipynb)
-[![SpecStream Live Data Store](https://api.specstream.ai/v1/badge/dataset?family=subprocessors)](https://specstream.ai/data)
+# Open B2B Datasets Directory (SpecStream)
 
-> **December 2026 Update:** SpecStream now indexes **2,180,930,388+ verified buyable lists across 1,364 live data families** at [specstream.ai/data](https://specstream.ai/data). Launch the interactive [Google Colab Explorer](https://colab.research.google.com/github/Specstreamai/open-b2b-datasets-directory/blob/main/SpecStream_2026_Live_Web_Data_Catalog.ipynb) or read the [December 2026 Global Web Data Benchmark Report (PDF)](./specstream-2026-global-web-data-benchmark.pdf).
+The live directory of **20.75M+ verified CSV and Excel commercial datasets** in clean English at [specstream.ai/data](https://specstream.ai/data), plus **105 free CC BY 4.0 basic CSV datasets** (zero PII, open attribution) at [specstream.ai/datasets](https://specstream.ai/datasets) and our **15,037 page searchable static catalog** at [specstream.github.io](https://specstream.github.io/).
 
-# Open B2B Datasets Directory: every SpecStream data family, with live row counts, columns and direct links
+Every commercial dataset is built from primary public registers, SEC EDGAR filings, federal procurement portals, DNS and SaaS trust centers, clinical and healthcare registries, and verified business websites with a direct source URL on every row.
 
-SpecStream is the live web data engine. This repository is the map of its public Instant Data Store at [specstream.ai/data](https://specstream.ai/data): **1,364 dataset hubs** and **2.18B+ ready CSV and Excel datasets** across 66 languages and 213 countries, each verified from official public registers, procurement portals, DNS and trust centers, SEC EDGAR, clinical trial registries, and company websites with a direct source URL on every row.
+Every dataset downloads instantly in USD ($15 for up to 500 rows, $49 for 501 to 25,000 rows, $79 for over 25,000 rows via Card, PayPal, Apple Pay, Google Pay, or Link, no account required), or is queried directly over MCP (`https://api.specstream.ai/mcp`), NLWeb (`https://specstream.ai/ask`), and keyless catalog search (`https://specstream.ai/v1/data/lists/search`).
 
-Every dataset downloads instantly by card, PayPal, Apple Pay, Google Pay, or 27 global payment methods ($15 to $99 one time, no account required), or is queried directly over MCP (`https://api.specstream.ai/mcp`), NLWeb (`https://specstream.ai/ask`), and our keyless Pure Deep Gold lookup API (`https://specstream.ai/v1/tools/pure-gold`).
+![Datasets](https://img.shields.io/badge/ready%20lists-20.75M%2B-green) ![Open CSVs](https://img.shields.io/badge/CC%20BY%204.0%20CSVs-105-blue) ![Pricing](https://img.shields.io/badge/USD-$15%20%7C%20$49%20%7C%20$79-orange) ![Updated](https://img.shields.io/badge/updated-December%2012%2C%202026-lightgrey)
 
-![Hubs](https://img.shields.io/badge/dataset%20hubs-1%2C364-blue) ![Ready lists](https://img.shields.io/badge/ready%20lists-2.18B%2B-green) ![Pricing](https://img.shields.io/badge/one%20time-$15%20to%20$99-orange) ![Updated](https://img.shields.io/badge/updated-December%208%2C%202026-lightgrey)
+## Open Access Hubs and Research Mirrors
 
-## Pure Deep Gold v3 Flagship Verticals (Live Instant Download)
+| Surface | URL | Contents |
+| --- | --- | --- |
+| Open Dataset Catalog (CC BY 4.0) | [specstream.ai/datasets](https://specstream.ai/datasets) | 105 free downloadable basic CSV datasets (zero PII, attribution license) |
+| Static Dataset Catalog (15,037 Pages) | [specstream.github.io](https://specstream.github.io/) | Searchable HTML catalog covering core registries and Tier 1 Pro verticals |
+| Free Basic CSV Index (GitHub Pages) | [specstream.github.io/free-datasets.html](https://specstream.github.io/free-datasets.html) | Direct download index for all 105 CC BY 4.0 basic CSVs |
+| Original Market Reports (12,079 Reports) | [specstream.ai/reports](https://specstream.ai/reports) | Primary source statistical breakdowns backed by live CSVs |
+| Harvard Dataverse Benchmark | [doi:10.7910/DVN/5JCJEJ](https://doi.org/10.7910/DVN/5JCJEJ) | SaaS Subprocessor Disclosure Benchmark across 10,613 Trust Centers |
+| Hugging Face Catalog Parquet | [SpecStreamAI/pure-gold-2026-catalog-index](https://huggingface.co/datasets/SpecStreamAI/pure-gold-2026-catalog-index) | Structured Parquet catalog index |
 
-| Vertical | Hub URL | Sample API (No Key, 5 Live Rows) | Price |
-| --- | --- | --- | --- |
-| Ecommerce and Retail Stores (Shopify, WooCommerce, Brands) | [specstream.ai/data/ecom-retail-v3-lists](https://specstream.ai/data/ecom-retail-v3-lists) | [`/v1/tools/pure-gold/shopify?q=klaviyo`](https://specstream.ai/v1/tools/pure-gold/shopify?q=klaviyo) | $15 to $99 |
-| Enterprise DNS AI and SaaS Tech Stack | [specstream.ai/data/dns-stack-v3-lists](https://specstream.ai/data/dns-stack-v3-lists) | [`/v1/tools/pure-gold/dns-stack?q=anthropic`](https://specstream.ai/v1/tools/pure-gold/dns-stack?q=anthropic) | $15 to $99 |
-| Live ATS Hiring and Engineering Tech Stack | [specstream.ai/data/ats-hiring-v3-lists](https://specstream.ai/data/ats-hiring-v3-lists) | [`/v1/tools/pure-gold/ats-hiring?q=pytorch`](https://specstream.ai/v1/tools/pure-gold/ats-hiring?q=pytorch) | $15 to $99 |
-| SaaS Trust Centers and Subprocessor Compliance (SOC 2, ISO 27001, DORA) | [specstream.ai/data/trust-comp-v3-lists](https://specstream.ai/data/trust-comp-v3-lists) | [`/v1/tools/pure-gold/trust-centers?q=soc2`](https://specstream.ai/v1/tools/pure-gold/trust-centers?q=soc2) | $15 to $99 |
-| SEC Form D Funded Startups | [specstream.ai/data/sec-formd-v3-lists](https://specstream.ai/data/sec-formd-v3-lists) | [`/v1/tools/pure-gold/sec-formd?q=california`](https://specstream.ai/v1/tools/pure-gold/sec-formd?q=california) | $15 to $99 |
-| Private Equity Aging Owner Rollup SMBs | [specstream.ai/data/pe-smb-v3-lists](https://specstream.ai/data/pe-smb-v3-lists) | [`/v1/tools/pure-gold/pe-smb?q=hvac`](https://specstream.ai/v1/tools/pure-gold/pe-smb?q=hvac) | $15 to $99 |
-| App Marketplace Publishers and Micro PE Plugins | [specstream.ai/data/app-pub-v3-lists](https://specstream.ai/data/app-pub-v3-lists) | [`/v1/tools/pure-gold/app-publishers?q=shopify`](https://specstream.ai/v1/tools/pure-gold/app-publishers?q=shopify) | $15 to $99 |
-| High Authority Web Domains and Public Tech Stack | [specstream.ai/data/dns-pub-v3-lists](https://specstream.ai/data/dns-pub-v3-lists) | [`/v1/tools/pure-gold/dns-stack?q=cloudflare`](https://specstream.ai/v1/tools/pure-gold/dns-stack?q=cloudflare) | $15 to $99 |
+## Flagship Commercial Hubs (Instant USD CSV and Excel Download)
+
+| Vertical | Hub URL | Pricing (USD) |
+| --- | --- | --- |
+| Global Local Businesses and Categories | [specstream.ai/data/businesses](https://specstream.ai/data/businesses) | $15, $49, or $79 |
+| SaaS Subprocessors and Trust Centers | [specstream.ai/data/subprocessors](https://specstream.ai/data/subprocessors) | $15, $49, or $79 |
+| Companies Using Software and Cloud Tech | [specstream.ai/data/companies-using](https://specstream.ai/data/companies-using) | $15, $49, or $79 |
+| SEC Registered Investment Advisers (Form ADV) | [specstream.ai/data/investment-advisers](https://specstream.ai/data/investment-advisers) | $15, $49, or $79 |
+| SEC Private Funds (PE, VC, Hedge Funds) | [specstream.ai/data/private-funds](https://specstream.ai/data/private-funds) | $15, $49, or $79 |
+| SEC Form D Funded Startups | [specstream.ai/data/form-d](https://specstream.ai/data/form-d) | $15, $49, or $79 |
+| Global B2B Verified Corporate Emails (Pro) | [specstream.ai/data/global-b2b-verified-emails-pro-lists](https://specstream.ai/data/global-b2b-verified-emails-pro-lists) | $15, $49, or $79 |
+| Global Verified Business Phones (Pro) | [specstream.ai/data/global-business-phones-pro-lists](https://specstream.ai/data/global-business-phones-pro-lists) | $15, $49, or $79 |
+| Global SaaS Buyer Intent (Pro) | [specstream.ai/data/global-saas-buyer-intent-pro-lists](https://specstream.ai/data/global-saas-buyer-intent-pro-lists) | $15, $49, or $79 |
+| US New Healthcare Providers (NPI) | [specstream.ai/data/new-health-providers](https://specstream.ai/data/new-health-providers) | $15, $49, or $79 |
+| US Hiring and H1B Employers | [specstream.ai/data/hiring](https://specstream.ai/data/hiring) | $15, $49, or $79 |
+| Retail Brand Store Locations | [specstream.ai/data/store-locations](https://specstream.ai/data/store-locations) | $15, $49, or $79 |
+| US FMCSA Trucking Carriers and Fleets | [specstream.ai/data/carriers](https://specstream.ai/data/carriers) | $15, $49, or $79 |
+| US Federal Awards and Expiring Contracts | [specstream.ai/data/federal-awards](https://specstream.ai/data/federal-awards) | $15, $49, or $79 |
+| US Business Registrations and Licenses | [specstream.ai/data/business-registrations](https://specstream.ai/data/business-registrations) | $15, $49, or $79 |
+| US Foundations and IRS 501(c)(3) Nonprofits | [specstream.ai/data/funders](https://specstream.ai/data/funders) | $15, $49, or $79 |
 
 ## Contents
 
@@ -57,7 +73,7 @@ Every page also has a Markdown twin for agents and scripts: add `.md` to any `sp
 
 ## The catalog
 
-Counts were read from the live catalog on December 8, 2026. **Lists** is the number of ready lists in the family, **Rows** the size of its largest list. Each family name links to its page on specstream.ai.
+Counts were read from the live catalog on December 12, 2026. **Lists** is the number of ready lists in the family, **Rows** the size of its largest list. Each family name links to its page on specstream.ai.
 
 ### Companies and funding
 
